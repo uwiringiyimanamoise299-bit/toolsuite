@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToolSuite VIP — 50+ Premium Tools in One Subscription</title>
+  <meta name="description" content="Get access to 50+ premium ecommerce, agency, and creator tools in one simple subscription. Trusted by 4,400+ active members." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#070b14',
+            surface: '#111827',
+            surfaceLight: '#161f33',
+          },
+          boxShadow: {
+            'glow': '0 10px 35px -5px rgba(59, 130, 246, 0.4)',
+            'glow-lg': '0 16px 45px -5px rgba(99, 102, 241, 0.5)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #070b14;
+      color: #f9fafb;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Hero Background with Dark Gradient Overlay */
+    .hero-bg {
+      background-image: 
+        linear-gradient(180deg, rgba(7, 11, 20, 0.72) 0%, rgba(7, 11, 20, 0.88) 70%, #070b14 100%),
+        url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    /* Gradient Text Utility */
+    .gradient-text {
+      background: linear-gradient(90deg, #60a5fa 0%, #a78bfa 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Primary Button Gradient & Hover */
+    .btn-primary {
+      background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+      transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 40px -6px rgba(99, 102, 241, 0.55);
+    }
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Glassmorphic Top Navbar */
+    .glass-nav {
+      background: rgba(7, 11, 20, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-500/30 selection:text-blue-200">
+
+  <!-- Sticky Top Navigation Bar -->
+  <nav class="glass-nav fixed top-0 left-0 right-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-blue-500/20">
+          <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>
+        <span class="font-bold text-white tracking-tight text-lg">ToolSuite <span class="text-blue-400">VIP</span></span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
+        <a href="#features" class="hover:text-white transition-colors">What You Get</a>
+        <a href="#how-it-works" class="hover:text-white transition-colors">How It Works</a>
+        <a href="#reviews" class="hover:text-white transition-colors">Reviews</a>
+      </div>
+
+      <a 
+        href="https://whop.com/toolsuite/buy-vip?a=umoised7" 
+        target="_blank" 
+        rel="noopener noreferrer sponsored"
+        class="btn-primary text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-md"
+      >
+        Get Access →
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero-bg relative min-h-[86vh] flex items-center justify-center pt-24 pb-20 px-4 sm:px-6">
+    <!-- Decorative Radial Glow -->
+    <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-blue-600/20 blur-[120px] rounded-full pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto text-center">
+      <!-- Top Trust Badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/15 border border-blue-400/35 text-blue-300 text-xs sm:text-sm font-semibold mb-7 backdrop-blur-sm">
+        <span>🏆 #1 on the Market</span>
+        <span class="text-blue-500/60">•</span>
+        <span>4,400+ Active Members</span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.12] mb-6">
+        All the Tools You Need in <br class="hidden sm:inline" />
+        <span class="gradient-text">One Subscription</span>
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="text-base sm:text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed mb-9">
+        Stop overpaying for dozens of separate monthly bills. Unlock instant access to 
+        <strong class="text-white font-semibold">50+ premium ecommerce, agency, and creator tools</strong> in one simple place.
+      </p>
+
+      <!-- Primary CTA -->
+      <div class="flex flex-col items-center">
+        <a 
+          href="https://whop.com/toolsuite/buy-vip?a=umoised7" 
+          target="_blank" 
+          rel="noopener noreferrer sponsored"
+          class="btn-primary shadow-glow inline-flex items-center justify-center gap-2.5 text-white font-bold text-base sm:text-lg px-8 py-4 rounded-xl w-full sm:w-auto"
+        >
+          <span>Get VIP Access on Whop</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </a>
+
+        <!-- Micro-Trust Row -->
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5 text-xs sm:text-sm text-gray-400">
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+            Ready in under 2 minutes
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-amber-400 fill-amber-400" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <strong class="text-gray-200 font-semibold">4.7/5</strong> (842 ratings)
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+            Cancel anytime
+          </span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 01: WHAT YOU GET -->
+  <section id="features" class="py-20 sm:py-24 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-blue-400 text-xs font-bold tracking-widest uppercase">Section 01 • What You Get</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2.5 mb-4 tracking-tight">
+          Cut Your Software Costs, Keep Full Power
+        </h2>
+        <p class="text-gray-400 text-base sm:text-lg">
+          Trusted by top ecommerce communities, agencies, and creators to protect cashflow without slowing down execution.
+        </p>
+      </div>
+
+      <!-- 3-Column Stats Bar -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-8 reveal">
+        <div class="bg-surface border border-white/10 rounded-2xl p-6 text-center hover:border-blue-500/30 transition-colors">
+          <div class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">4.4K+</div>
+          <div class="text-sm text-gray-400 mt-1.5 font-medium">Active Members</div>
+        </div>
+        <div class="bg-surface border border-white/10 rounded-2xl p-6 text-center hover:border-amber-500/30 transition-colors">
+          <div class="text-3xl sm:text-4xl font-extrabold text-amber-400 tracking-tight">4.7 ★</div>
+          <div class="text-sm text-gray-400 mt-1.5 font-medium">842 Reviews • 90% 5-Star</div>
+        </div>
+        <div class="bg-surface border border-white/10 rounded-2xl p-6 text-center hover:border-indigo-500/30 transition-colors">
+          <div class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">50+</div>
+          <div class="text-sm text-gray-400 mt-1.5 font-medium">Premium Tools Included</div>
+        </div>
+      </div>
+
+      <!-- 4 Feature Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+        <!-- Feature 1 -->
+        <div class="bg-surface border border-white/10 rounded-2xl p-6 hover:border-blue-500/40 hover:-translate-y-1 transition-all duration-200">
+          <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-400/25 flex items-center justify-center text-blue-400 mb-5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Full Functionality</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Use 50+ premium tools ready for ecommerce research, agency work, and daily creator workflows.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-surface border border-white/10 rounded-2xl p-6 hover:border-emerald-500/40 hover:-translate-y-1 transition-all duration-200">
+          <div class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-400/25 flex items-center justify-center text-emerald-400 mb-5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Built for Cashflow</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Save hundreds every month by replacing multiple expensive subscriptions with one simple plan.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-surface border border-white/10 rounded-2xl p-6 hover:border-indigo-500/40 hover:-translate-y-1 transition-all duration-200">
+          <div class="w-11 h-11 rounded-xl bg-indigo-500/15 border border-indigo-400/25 flex items-center justify-center text-indigo-400 mb-5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Private Browser Access</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Launch any tool from the custom extension and get automatically logged in—zero password juggling.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="bg-surface border border-white/10 rounded-2xl p-6 hover:border-sky-500/40 hover:-translate-y-1 transition-all duration-200">
+          <div class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/25 flex items-center justify-center text-sky-400 mb-5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Fast Support</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">
+            Responsive team that keeps tools running smoothly and resolves issues within minutes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 02: HOW IT WORKS -->
+  <section id="how-it-works" class="py-20 sm:py-24 px-4 sm:px-6 bg-gradient-to-b from-[#0b1120] to-obsidian border-y border-white/5">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-blue-400 text-xs font-bold tracking-widest uppercase">Section 02 • How It Works</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2.5 mb-4 tracking-tight">
+          Up and Running in Under 2 Minutes
+        </h2>
+        <p class="text-gray-400 text-base sm:text-lg">
+          No complicated setup. Access is provided seamlessly through a private browser and custom extension.
+        </p>
+      </div>
+
+      <!-- 3-Step Visual Setup Flow -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative reveal">
+        <!-- Connecting Line (Desktop Only) -->
+        <div class="hidden md:block absolute top-11 left-[16%] right-[16%] h-px bg-gradient-to-r from-blue-500/0 via-blue-500/40 to-indigo-500/0 pointer-events-none"></div>
+
+        <!-- Step 1 -->
+        <div class="relative bg-surfaceLight border border-white/10 rounded-2xl p-7 hover:border-blue-500/35 transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 text-white font-extrabold text-base flex items-center justify-center shadow-lg shadow-blue-500/25 mb-5">
+            1
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2.5">Activate ToolSuite VIP</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Complete your secure checkout on Whop to unlock immediate membership access to the entire platform.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="relative bg-surfaceLight border border-white/10 rounded-2xl p-7 hover:border-blue-500/35 transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 text-white font-extrabold text-base flex items-center justify-center shadow-lg shadow-blue-500/25 mb-5">
+            2
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2.5">Open the Private Browser</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Launch the included private browser with the custom ToolSuite extension pre-configured for smooth access.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="relative bg-surfaceLight border border-white/10 rounded-2xl p-7 hover:border-blue-500/35 transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 text-white font-extrabold text-base flex items-center justify-center shadow-lg shadow-blue-500/25 mb-5">
+            3
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2.5">Click Any Tool &amp; Go</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Select the tool you need from the dashboard and you’re automatically logged in and ready to work.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 03: REVIEWS & FINAL CTA -->
+  <section id="reviews" class="py-20 sm:py-24 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-blue-400 text-xs font-bold tracking-widest uppercase">Section 03 • Reviews &amp; Access</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2.5 mb-4 tracking-tight">
+          Loved by Founders, Agencies &amp; Creators
+        </h2>
+        <p class="text-gray-400 text-base sm:text-lg">
+          Real feedback from verified buyers who rely on ToolSuite every single day.
+        </p>
+      </div>
+
+      <!-- 3 Verified Review Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16 reveal">
+        <!-- Review 1 -->
+        <div class="bg-surface border border-white/10 rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 text-sm mb-4">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="text-gray-200 text-sm sm:text-base leading-relaxed mb-6">
+              "If you own a agency, ecom etc you need this! Rana is a goat."
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-gray-400">
+            <span class="font-semibold text-gray-300">@unknownsenderr</span>
+            <span>6 months after purchase</span>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-surface border border-white/10 rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 text-sm mb-4">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="text-gray-200 text-sm sm:text-base leading-relaxed mb-6">
+              "Its a great use for the ecom business and saves a lot off money that you can youfor the cashflow! Also great customer service! I highly recommend it to anyone"
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-gray-400">
+            <span class="font-semibold text-gray-300">Damian (@damianpi02)</span>
+            <span>5 months after purchase</span>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-surface border border-white/10 rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-400 text-sm mb-4">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <p class="text-gray-200 text-sm sm:text-base leading-relaxed mb-6">
+              "This is fire I didn’t even know things like this existed"
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-gray-400">
+            <span class="font-semibold text-gray-300">Michael Hernandez (@makoli6000)</span>
+            <span>8 months after purchase</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- High-Converting Gradient CTA Banner -->
+      <div class="relative overflow-hidden rounded-3xl border border-blue-400/30 bg-gradient-to-br from-blue-600/20 via-indigo-600/15 to-surface p-8 sm:p-14 text-center reveal">
+        <div class="absolute -top-24 -right-24 w-64 h-64 bg-indigo-500/20 blur-[80px] rounded-full pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-64 h-64 bg-blue-500/20 blur-[80px] rounded-full pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-2xl mx-auto">
+          <h3 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+            Ready to Unlock 50+ Premium Tools Today?
+          </h3>
+          <p class="text-gray-300 text-base sm:text-lg mb-8">
+            Join over 4,400 active members on Whop and simplify your workflow in under 2 minutes.
+          </p>
+          <a 
+            href="https://whop.com/toolsuite/buy-vip?a=umoised7" 
+            target="_blank" 
+            rel="noopener noreferrer sponsored"
+            class="btn-primary shadow-glow inline-flex items-center justify-center gap-2.5 text-white font-bold text-base sm:text-lg px-9 py-4 rounded-xl w-full sm:w-auto"
+          >
+            <span>Go to Official Whop Checkout</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER & AFFILIATE DISCLOSURE -->
+  <footer class="border-t border-white/10 py-10 px-4 sm:px-6 text-center">
+    <div class="max-w-3xl mx-auto">
+      <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+        <strong class="text-gray-300 font-semibold">Affiliate Disclosure:</strong> This page contains an affiliate link. If you subscribe through the link above, I may earn a commission at no extra cost to you. Please check the official Whop page for current pricing, credits, and refund terms.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Subtle Scroll Reveal Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealElements = document.querySelectorAll('.reveal');
+      
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.12,
+          rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealElements.forEach(el => observer.observe(el));
+      } else {
+        // Fallback for older browsers
+        revealElements.forEach(el => el.classList.add('is-visible'));
+      }
+    });
+  </script>
+</body>
+</html>
